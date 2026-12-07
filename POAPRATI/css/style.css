@@ -1,0 +1,1359 @@
+
+/* =================================
+   POA PRA TI - IDENTIDADE VISUAL
+================================= */
+
+:root {
+    --bege: #ebe3d3;
+    --amarelo: #d8a84b;
+    --lilas: #debeff;
+    --azul: #202747;
+    --verde: #234441;
+    --branco: #fffdf8;
+    --cinza: #777787;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bege);
+    color: var(--azul);
+    font-family: 'DM Sans', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+/* =================================
+   CABEÇALHO
+================================= */
+
+.cabecalho {
+    background: var(--azul);
+    color: var(--branco);
+    padding: 19px 0;
+}
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    color: var(--amarelo);
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.logo strong {
+    display: block;
+    font-size: 19px;
+    letter-spacing: 2px;
+}
+
+.logo small {
+    display: block;
+    margin-top: 4px;
+    color: var(--lilas);
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.topo-link {
+    color: var(--bege);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.topo-link span {
+    color: var(--amarelo);
+    font-size: 17px;
+    margin-left: 8px;
+}
+
+/* =================================
+   MENU
+================================= */
+
+.menu {
+    background: var(--verde);
+    padding: 15px 0;
+}
+
+.menu-conteudo {
+    display: flex;
+    gap: 38px;
+}
+
+.menu a {
+    color: var(--bege);
+    font-size: 12px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: var(--amarelo);
+}
+
+/* =================================
+   APRESENTAÇÃO
+================================= */
+
+.hero {
+    padding: 65px 0;
+    overflow: hidden;
+}
+
+.hero-conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.etiqueta {
+    color: var(--verde);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.bolinha {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: var(--amarelo);
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+.hero h1 {
+    margin: 22px 0;
+    color: var(--azul);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 6vw, 72px);
+    line-height: 1.05;
+    letter-spacing: -2px;
+}
+
+.hero h1 em {
+    color: var(--verde);
+}
+
+.hero-texto > p {
+    max-width: 440px;
+    color: var(--cinza);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.botao {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 16px 21px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.botao:hover {
+    transform: translateY(-4px);
+}
+
+.botao-amarelo {
+    margin-top: 27px;
+    background: var(--amarelo);
+    color: var(--azul);
+}
+
+.botao-amarelo span {
+    font-size: 18px;
+}
+
+.hero-frase {
+    margin-top: 30px;
+    color: var(--verde);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.hero-frase span {
+    color: var(--amarelo);
+    font-size: 18px;
+    margin-right: 6px;
+}
+
+.hero-imagem {
+    height: 390px;
+    position: relative;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 15px 15px 0 var(--lilas);
+}
+
+.hero-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-imagem::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent 45%,
+        rgba(32,39,71,.85)
+    );
+}
+
+.imagem-legenda {
+    position: absolute;
+    z-index: 2;
+    bottom: 25px;
+    left: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    color: white;
+}
+
+.imagem-legenda span {
+    color: var(--amarelo);
+    font-size: 9px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.imagem-legenda strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+}
+
+.hero-selo {
+    position: absolute;
+    z-index: 3;
+    top: 20px;
+    right: 20px;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: var(--amarelo);
+    color: var(--azul);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(10deg);
+}
+
+.hero-selo span {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.hero-selo strong {
+    font-size: 12px;
+}
+
+.hero-selo small {
+    font-size: 8px;
+    font-weight: bold;
+}
+
+/* =================================
+   SEÇÕES
+================================= */
+
+.secao {
+    padding: 75px 0;
+}
+
+.eventos {
+    background: var(--branco);
+}
+
+.cabecalho-secao {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.sobretitulo {
+    color: var(--verde);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.cabecalho-secao h2 {
+    margin-top: 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 43px);
+}
+
+.cabecalho-secao h2 em {
+    color: var(--verde);
+}
+
+.cabecalho-secao p {
+    margin-top: 10px;
+    color: var(--cinza);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.contador {
+    color: #a4a0a0;
+    font-size: 9px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+/* =================================
+   CALENDÁRIO
+================================= */
+
+.calendario-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 25px;
+    margin-top: 35px;
+    align-items: stretch;
+}
+
+.calendario-painel {
+    background: var(--bege);
+    padding: 25px;
+    border-radius: 6px;
+}
+
+.calendario-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.calendario-topo h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: var(--azul);
+}
+
+.calendario-topo button {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: var(--azul);
+    color: var(--branco);
+    font-size: 23px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.calendario-topo button:hover {
+    background: var(--verde);
+}
+
+.calendario-topo button:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+}
+
+.calendario-semana,
+.calendario-dias {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 7px;
+    text-align: center;
+}
+
+.calendario-semana {
+    margin-bottom: 12px;
+}
+
+.calendario-semana span {
+    color: var(--verde);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.dia-calendario {
+    position: relative;
+    min-height: 43px;
+    border: none;
+    border-radius: 5px;
+    background: var(--branco);
+    color: var(--azul);
+    font-size: 12px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.dia-calendario:hover {
+    background: var(--lilas);
+}
+
+.dia-calendario.selecionado {
+    background: var(--amarelo);
+    font-weight: 800;
+}
+
+.dia-calendario:disabled {
+    opacity: .3;
+    cursor: not-allowed;
+}
+
+.dia-calendario.tem-evento::after {
+    content: "";
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--verde);
+}
+
+.dia-calendario.selecionado.tem-evento::after {
+    background: var(--azul);
+}
+
+.legenda-calendario {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    color: var(--cinza);
+    font-size: 10px;
+}
+
+.ponto-legenda {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--verde);
+}
+
+/* =================================
+   EVENTOS DO DIA
+================================= */
+
+.agenda-dia {
+    padding: 25px;
+    background: var(--azul);
+    color: var(--branco);
+    border-radius: 6px;
+}
+
+.agenda-dia .sobretitulo {
+    color: var(--lilas);
+}
+
+.agenda-dia h3 {
+    margin: 12px 0 22px;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: var(--amarelo);
+}
+
+.evento-agenda {
+    padding: 16px 0;
+    border-top: 1px solid rgba(255,255,255,.18);
+}
+
+.evento-agenda h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.evento-agenda p {
+    margin: 5px 0;
+    color: #e0dfeb;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.evento-agenda a {
+    display: inline-block;
+    margin-top: 12px;
+    color: var(--amarelo);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.sem-eventos {
+    color: #e0dfeb;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* =================================
+   PESQUISA E FILTROS
+================================= */
+
+.ferramentas {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.pesquisa {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 15px;
+    min-height: 48px;
+    background: var(--bege);
+    border-radius: 4px;
+}
+
+.pesquisa span {
+    font-size: 25px;
+    color: var(--verde);
+}
+
+.pesquisa input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--azul);
+    font-size: 11px;
+}
+
+.pesquisa input::placeholder {
+    color: #96929a;
+}
+
+.ferramentas select {
+    border: 1px solid #e1d9cd;
+    padding: 0 12px;
+    background: var(--branco);
+    border-radius: 4px;
+    color: var(--azul);
+    font-size: 10px;
+    cursor: pointer;
+}
+
+/* =================================
+   CARDS DE EVENTOS
+================================= */
+
+.eventos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card-evento {
+    background: white;
+    border-radius: 5px;
+    overflow: hidden;
+    border: 1px solid #eee9e0;
+    transition: .3s;
+}
+
+.card-evento:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(32,39,71,.12);
+}
+
+.card-imagem {
+    height: 210px;
+    position: relative;
+    overflow: hidden;
+}
+
+.card-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.card-evento:hover .card-imagem img {
+    transform: scale(1.06);
+}
+
+.tag-evento,
+.tag-preco {
+    position: absolute;
+    top: 13px;
+    padding: 7px 10px;
+    border-radius: 3px;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.tag-evento {
+    left: 13px;
+    background: var(--azul);
+    color: white;
+}
+
+.tag-preco {
+    right: 13px;
+    background: var(--amarelo);
+    color: var(--azul);
+}
+
+.tag-pago {
+    background: var(--lilas);
+}
+
+.card-conteudo {
+    padding: 20px;
+}
+
+.card-data {
+    color: var(--verde);
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.card-conteudo h3 {
+    margin: 12px 0 8px;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: var(--azul);
+}
+
+.card-conteudo p {
+    min-height: 57px;
+    color: var(--cinza);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.card-informacoes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 17px;
+    padding: 12px 0;
+    border-top: 1px solid #eee9e0;
+    color: var(--cinza);
+    font-size: 9px;
+}
+
+.card-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--verde);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.card-link span {
+    color: var(--amarelo);
+    font-size: 19px;
+}
+
+.aviso {
+    margin-top: 20px;
+    color: #99939a;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.card-evento[hidden] {
+    display: none;
+}
+
+/* =================================
+   CATEGORIAS
+================================= */
+
+.categorias {
+    background: var(--azul);
+}
+
+.cabecalho-claro .sobretitulo {
+    color: var(--lilas);
+}
+
+.cabecalho-claro h2 {
+    color: var(--branco);
+}
+
+.cabecalho-claro h2 em {
+    color: var(--amarelo);
+}
+
+.cabecalho-claro p,
+.cabecalho-claro .contador {
+    color: #c6c7d1;
+}
+
+.categorias-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.categoria {
+    min-height: 195px;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.categoria:hover {
+    transform: translateY(-7px) rotate(-1deg);
+}
+
+.categoria-lilas {
+    background: var(--lilas);
+    color: var(--azul);
+}
+
+.categoria-amarela {
+    background: var(--amarelo);
+    color: var(--azul);
+}
+
+.categoria-verde {
+    background: var(--verde);
+    color: white;
+}
+
+.categoria-bege {
+    background: var(--bege);
+    color: var(--azul);
+}
+
+.categoria-numero {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    font-size: 10px;
+    font-weight: bold;
+    opacity: .65;
+}
+
+.categoria-icone {
+    font-size: 35px;
+}
+
+.categoria h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+}
+
+.categoria p {
+    margin-top: 6px;
+    font-size: 10px;
+    opacity: .8;
+}
+
+.categoria-seta {
+    position: absolute;
+    right: 18px;
+    bottom: 18px;
+    font-size: 22px;
+}
+
+/* =================================
+   SOBRE O PROJETO
+================================= */
+
+.sobre {
+    padding: 60px 0;
+    background: var(--verde);
+}
+
+.sobre-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.sobre-simbolo {
+    color: var(--lilas);
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.sobre-simbolo span {
+    color: var(--amarelo);
+    font-size: 20px;
+    vertical-align: top;
+}
+
+.sobre .sobretitulo {
+    color: var(--lilas);
+}
+
+.sobre h2 {
+    margin-top: 10px;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    line-height: 1.2;
+}
+
+.sobre h2 em {
+    color: var(--amarelo);
+}
+
+.sobre p {
+    margin-top: 10px;
+    color: #d8e0da;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.botao-claro {
+    background: var(--bege);
+    color: var(--azul);
+    white-space: nowrap;
+}
+
+/* =================================
+   RODAPÉ
+================================= */
+
+.rodape {
+    padding: 23px 0;
+    background: var(--azul);
+}
+
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-rodape .logo-icon {
+    font-size: 28px;
+}
+
+.logo-rodape strong {
+    font-size: 15px;
+}
+
+.logo-rodape small {
+    font-size: 7px;
+}
+
+.rodape p {
+    color: var(--bege);
+    font-size: 10px;
+}
+
+.copyright {
+    color: #aeb0bc;
+    font-size: 9px;
+}
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 850px) {
+
+    .hero-conteudo {
+        gap: 30px;
+    }
+
+    .eventos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .categorias-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-imagem {
+        height: 330px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .calendario-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .calendario-painel,
+    .agenda-dia {
+        padding: 18px;
+    }
+
+    .calendario-topo h3 {
+        font-size: 21px;
+    }
+
+    .calendario-semana,
+    .calendario-dias {
+        gap: 4px;
+    }
+
+    .dia-calendario {
+        min-height: 39px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .topo-link {
+        font-size: 8px;
+    }
+
+    .menu-conteudo {
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .menu a {
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 45px 0;
+    }
+
+    .hero-conteudo {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    .hero-imagem {
+        height: 280px;
+    }
+
+    .secao {
+        padding: 55px 0;
+    }
+
+    .cabecalho-secao {
+        align-items: flex-start;
+    }
+
+    .contador {
+        display: none;
+    }
+
+    .ferramentas {
+        flex-direction: column;
+    }
+
+    .ferramentas select {
+        min-height: 43px;
+    }
+
+    .eventos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-imagem {
+        height: 220px;
+    }
+
+    .categorias-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .categoria {
+        min-height: 160px;
+        padding: 14px;
+    }
+
+    .categoria h3 {
+        font-size: 20px;
+    }
+
+    .sobre-conteudo {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .sobre-simbolo {
+        display: none;
+    }
+
+    .rodape-conteudo {
+        flex-wrap: wrap;
+    }
+
+    .rodape p {
+        order: 3;
+        width: 100%;
+    }
+
+    .copyright {
+        margin-left: auto;
+    }
+}
+
+/* =================================
+   PÁGINAS INTERNAS DOS EVENTOS
+================================= */
+
+.pagina-evento {
+    background: var(--branco);
+}
+
+.titulo-evento {
+    margin-top: 18px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 65px);
+    color: var(--azul);
+}
+
+.titulo-evento em,
+.descricao-evento em {
+    color: var(--verde);
+}
+
+.descricao-evento {
+    max-width: 650px;
+    margin-top: 15px;
+    color: var(--cinza);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* CARTAZ DO EVENTO */
+
+.evento-poster {
+    min-height: 330px;
+    margin: 35px 0;
+    padding: 35px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.evento-poster span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.evento-poster h2 {
+    margin: 20px 0;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 7vw, 80px);
+    line-height: .95;
+}
+
+.evento-poster h2 em {
+    font-style: italic;
+}
+
+.evento-poster p {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.evento-poster strong {
+    margin-top: 25px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.poster-verao {
+    background: var(--azul);
+    color: var(--branco);
+    box-shadow: 12px 12px 0 var(--lilas);
+}
+
+.poster-verao h2 em {
+    color: var(--amarelo);
+}
+
+.poster-reveillon {
+    background: var(--verde);
+    color: var(--branco);
+    box-shadow: 12px 12px 0 var(--amarelo);
+}
+
+.poster-reveillon h2 em {
+    color: var(--lilas);
+}
+
+/* INFORMAÇÕES DO EVENTO */
+
+.detalhes-evento {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 45px 0;
+}
+
+.informacao-evento {
+    padding: 22px;
+    background: var(--bege);
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.informacao-evento span {
+    color: var(--verde);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.informacao-evento strong {
+    color: var(--azul);
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+}
+
+/* TEXTOS E SERVIÇOS */
+
+.texto-detalhe,
+.servico-evento {
+    max-width: 800px;
+    margin: 55px 0;
+}
+
+.texto-detalhe h2,
+.servico-evento h2 {
+    margin: 15px 0 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    color: var(--azul);
+}
+
+.texto-detalhe h2 em,
+.servico-evento h2 em {
+    color: var(--verde);
+}
+
+.texto-detalhe p,
+.servico-evento p {
+    margin: 12px 0;
+    color: var(--cinza);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.servico-evento {
+    padding: 30px;
+    background: var(--bege);
+    border-radius: 5px;
+}
+
+.servico-evento .botao {
+    margin-top: 20px;
+}
+
+/* NAVEGAÇÃO ENTRE EVENTOS */
+
+.navegacao-eventos {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-top: 25px;
+    border-top: 1px solid #e6e0d6;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .evento-poster {
+        min-height: 260px;
+        padding: 25px;
+    }
+
+    .detalhes-evento {
+        grid-template-columns: 1fr;
+    }
+
+    .informacao-evento {
+        padding: 17px;
+    }
+
+    .texto-detalhe h2,
+    .servico-evento h2 {
+        font-size: 28px;
+    }
+
+    .servico-evento {
+        padding: 22px;
+    }
+
+    .navegacao-eventos {
+        flex-direction: column;
+    }
+
+    .navegacao-eventos .botao {
+        width: 100%;
+    }
+}
+
+/* =================================
+   IMAGENS - POA PRA TI
+================================= */
+
+/* IMAGEM PRINCIPAL */
+
+.hero-imagem {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-foto {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    display: block;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+
+/* IMAGENS DAS CATEGORIAS */
+
+.categoria {
+    position: relative;
+    overflow: hidden;
+}
+
+.categoria-imagem {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.imagem-evento {
+    width: 100%;
+    max-width: 900px;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    border-radius: 16px;
+    margin: 25px auto;
+}
+
+/* =================================
+   IMAGENS DAS PÁGINAS DE EVENTOS
+================================= */
+
+/* BANNER COM FOTOGRAFIA AO FUNDO */
+
+.evento-poster {
+    background-size: cover !important;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+    min-height: 380px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.evento-poster > * {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* FOTOGRAFIA ABAIXO DO BANNER */
+
+.imagem-evento {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    margin: 25px auto 35px;
+}
+
+/* AJUSTE PARA CELULARES */
+
+@media (max-width: 600px) {
+    .evento-poster {
+        min-height: 320px;
+        padding: 25px;
+    }
+
+    .imagem-evento {
+        height: 240px;
+    }
+}
