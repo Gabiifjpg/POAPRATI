@@ -1,0 +1,482 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>POA PRA TI | Descubra Porto Alegre</title>
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- JAVASCRIPT -->
+    <script src="./js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+        <div class="container topo">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">P.</span>
+
+                <span>
+                    <strong>POA PRA TI</strong>
+                    <small>PORTO ALEGRE, DO SEU JEITO.</small>
+                </span>
+            </a>
+
+            <a href="#eventos" class="topo-link">
+                ENCONTRE SEU PRÓXIMO ROLÊ
+                <span>↗</span>
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- MENU -->
+    <nav class="menu">
+        <div class="container menu-conteudo">
+
+            <a href="index.html" class="ativo">Início</a>
+            <a href="#eventos">Eventos</a>
+            <a href="#categorias">Categorias</a>
+            <a href="#sobre">Sobre o projeto</a>
+
+        </div>
+    </nav>
+
+
+    <main>
+
+        <!-- CALENDÁRIO DE EVENTOS -->
+        <section class="eventos secao" id="eventos">
+
+            <div class="container">
+
+                <div class="cabecalho-secao">
+
+                    <div>
+                        <span class="sobretitulo">
+                            SUA PRÓXIMA PROGRAMAÇÃO COMEÇA AQUI
+                        </span>
+
+                        <h2>O que tem <em>pra hoje?</em></h2>
+
+                        <p>
+                            Escolha uma data e descubra o que acontece
+                            em Porto Alegre.
+                        </p>
+                    </div>
+
+                    <span class="contador">01 / AGENDA</span>
+
+                </div>
+
+
+                <div class="calendario-layout">
+
+                    <!-- CALENDÁRIO -->
+                    <div class="calendario-painel">
+
+                        <div class="calendario-topo">
+
+                            <button id="mesAnterior"
+                                aria-label="Mês anterior">
+                                ‹
+                            </button>
+
+                            <h3 id="mesAno">Dezembro 2026</h3>
+
+                            <button id="proximoMes"
+                                aria-label="Próximo mês">
+                                ›
+                            </button>
+
+                        </div>
+
+
+                        <div class="calendario-semana">
+                            <span>DOM</span>
+                            <span>SEG</span>
+                            <span>TER</span>
+                            <span>QUA</span>
+                            <span>QUI</span>
+                            <span>SEX</span>
+                            <span>SÁB</span>
+                        </div>
+
+
+                        <div id="calendarioDias"
+                            class="calendario-dias">
+                        </div>
+
+
+                        <div class="legenda-calendario">
+                            <span class="ponto-legenda"></span>
+                            Dias com eventos cadastrados
+                        </div>
+
+                    </div>
+
+
+                    <!-- PROGRAMAÇÃO SELECIONADA -->
+                    <div class="agenda-dia">
+
+                        <span class="sobretitulo">
+                            PROGRAMAÇÃO SELECIONADA
+                        </span>
+
+                        <h3 id="dataSelecionada">
+                            07 de dezembro de 2026
+                        </h3>
+
+                        <div id="listaEventosDia">
+
+                            <p class="sem-eventos">
+                                Selecione uma data para consultar
+                                os eventos disponíveis.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EVENTOS EM DESTAQUE -->
+        <section class="secao eventos-destaque">
+
+            <div class="container">
+
+                <h2>Eventos em destaque</h2>
+
+                <div class="eventos-grid">
+
+                    <article class="card-evento">
+
+                        <div class="card-conteudo">
+
+                            <h3>Porto Verão Alegre</h3>
+
+                            <p>
+                                Festival de cultura, teatro e música.
+                            </p>
+
+                            <a href="evento1.html" class="card-link">
+                                CONHECER EVENTO ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="card-evento">
+
+                        <div class="card-conteudo">
+
+                            <h3>Réveillon Porto Alegre</h3>
+
+                            <p>
+                                Uma festa para receber 2027.
+                            </p>
+
+                            <a href="evento2.html" class="card-link">
+                                CONHECER EVENTO ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- APRESENTAÇÃO DO PROJETO -->
+        <section class="hero">
+
+            <div class="container hero-conteudo">
+
+                <div class="hero-texto">
+
+                    <span class="etiqueta">
+                        <span class="bolinha"></span>
+                        DESCUBRA PORTO ALEGRE
+                    </span>
+
+                    <h1>
+                        Tem sempre algo
+                        <em>novo por aí.</em>
+                    </h1>
+
+                    <p>
+                        Shows, feiras, cultura, gastronomia e
+                        experiências para aproveitar Porto Alegre
+                        do seu jeito.
+                    </p>
+
+                    <a href="#eventos" class="botao botao-amarelo">
+                        EXPLORAR PROGRAMAÇÃO
+                        <span>↗</span>
+                    </a>
+
+                    <div class="hero-frase">
+                        <span>✳</span>
+                        SUA CIDADE. SEUS MOMENTOS. SEU JEITO.
+                    </div>
+
+                </div>
+
+
+                <!-- IMAGEM PRINCIPAL -->
+                <div class="hero-imagem">
+
+                    <img
+                        src="./imagens/porto-alegre.jpg"
+                        alt="Vista de Porto Alegre"
+                        class="hero-foto"
+                    >
+
+                    <div class="imagem-legenda">
+                        <span>PORTO ALEGRE / RS</span>
+                        <strong>Tem muita coisa pra descobrir.</strong>
+                    </div>
+
+                    <div class="hero-selo">
+                        <span>POA</span>
+                        <strong>♥</strong>
+                        <small>TE ESPERA</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIAS -->
+        <section class="categorias secao" id="categorias">
+
+            <div class="container">
+
+                <div class="cabecalho-secao cabecalho-claro">
+
+                    <div>
+
+                        <span class="sobretitulo">
+                            ENCONTRE SEU TIPO DE ROLÊ
+                        </span>
+
+                        <h2>
+                            Tem opção pra <em>todo mundo.</em>
+                        </h2>
+
+                        <p>
+                            Explore diferentes experiências
+                            pela cidade.
+                        </p>
+
+                    </div>
+
+                    <span class="contador">02 / CATEGORIAS</span>
+
+                </div>
+
+
+                <div class="categorias-grid">
+
+                    <!-- CULTURA -->
+                    <a href="#eventos"
+                        class="categoria categoria-lilas"
+                        data-categoria="cultura">
+
+                        <img
+                            src="./imagens/cultura.jpg"
+                            alt="Exposição cultural e artística"
+                            class="categoria-imagem"
+                        >
+
+                        <span class="categoria-numero">01</span>
+                        <span class="categoria-icone">✳</span>
+
+                        <div>
+                            <h3>Cultura</h3>
+                            <p>Feiras, exposições e arte.</p>
+                        </div>
+
+                        <span class="categoria-seta">↗</span>
+
+                    </a>
+
+
+                    <!-- MÚSICA -->
+                    <a href="#eventos"
+                        class="categoria categoria-amarela"
+                        data-categoria="musica">
+
+                        <img
+                            src="./imagens/musica.jpg"
+                            alt="Apresentação musical"
+                            class="categoria-imagem"
+                        >
+
+                        <span class="categoria-numero">02</span>
+                        <span class="categoria-icone">♫</span>
+
+                        <div>
+                            <h3>Música</h3>
+                            <p>Shows e apresentações.</p>
+                        </div>
+
+                        <span class="categoria-seta">↗</span>
+
+                    </a>
+
+
+                    <!-- LAZER -->
+                    <a href="#eventos"
+                        class="categoria categoria-verde"
+                        data-categoria="lazer">
+
+                        <img
+                            src="./imagens/lazer.jpg"
+                            alt="Atividade de lazer ao ar livre"
+                            class="categoria-imagem"
+                        >
+
+                        <span class="categoria-numero">03</span>
+                        <span class="categoria-icone">☀</span>
+
+                        <div>
+                            <h3>Lazer</h3>
+                            <p>Parques e atividades.</p>
+                        </div>
+
+                        <span class="categoria-seta">↗</span>
+
+                    </a>
+
+
+                    <!-- GASTRONOMIA -->
+                    <a href="#eventos"
+                        class="categoria categoria-bege"
+                        data-categoria="gastronomia">
+
+                        <img
+                            src="./imagens/gastronomia.jpg"
+                            alt="Comida e gastronomia"
+                            class="categoria-imagem"
+                        >
+
+                        <span class="categoria-numero">04</span>
+                        <span class="categoria-icone">♡</span>
+
+                        <div>
+                            <h3>Gastronomia</h3>
+                            <p>Restaurantes e experiências.</p>
+                        </div>
+
+                        <span class="categoria-seta">↗</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE O PROJETO -->
+        <section class="sobre" id="sobre">
+
+            <div class="container sobre-conteudo">
+
+                <div class="sobre-simbolo">
+                    P<span>✳</span>
+                </div>
+
+                <div>
+
+                    <span class="sobretitulo">
+                        SOBRE O PROJETO
+                    </span>
+
+                    <h2>
+                        Porto Alegre,
+                        <em>do seu jeito.</em>
+                    </h2>
+
+                    <p>
+                        O POA PRA TI nasceu para facilitar a descoberta
+                        de eventos, lugares e atividades em Porto Alegre.
+                        Queremos reunir diferentes opções em um só lugar,
+                        ajudando você a aproveitar melhor seu tempo livre.
+                    </p>
+
+                </div>
+
+                <a href="#eventos" class="botao botao-claro">
+                    DESCOBRIR EVENTOS
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+
+        <div class="container rodape-conteudo">
+
+            <a href="index.html" class="logo logo-rodape">
+
+                <span class="logo-icon">P.</span>
+
+                <span>
+                    <strong>POA PRA TI</strong>
+                    <small>PORTO ALEGRE, DO SEU JEITO.</small>
+                </span>
+
+            </a>
+
+            <p>
+                Descubra. Explore. Aproveite Porto Alegre.
+            </p>
+
+            <span class="copyright">
+                © <span id="ano">2026</span> POA PRA TI
+            </span>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
